@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local runtime data
+data/
+logs/
+tmp/
+temp/
+*.tmp
+*.log
+
+# Local database / cache directories
+mysql-data/
+mysql_data/
+redis-data/
+redis_data/
+newapi-data/
+newapi_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
